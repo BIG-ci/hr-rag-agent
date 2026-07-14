@@ -1,0 +1,23 @@
+ollama:
+  base_url: "http://localhost:11434"
+  llm_model: "qwen3:8b"
+  embedding_model: "nomic-embed-text"
+
+chunking:
+  chunk_size: 500
+  chunk_overlap: 50
+
+retrieval:
+  top_k: 20
+  rerank_top_n: 5
+  collection_name: "hr_knowledge"
+
+memory:
+  window_size: 5
+
+router:
+  intent_threshold: 0.5
+
+paths:
+  data_dir: "./data/knowledge"
+  persist_dir: "./chroma_db"
